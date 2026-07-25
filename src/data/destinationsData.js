@@ -6,7 +6,6 @@ export const popularDestinations = [
   { id: 'rajasthan', title: 'Rajasthan', icon: '🏰', tag: 'Royal Trails', badge: 'Top travel pick', desc: 'Royal palaces, desert adventures, and colorful heritage experiences.', image: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
   { id: 'chardham', title: 'Char Dham', icon: '🕉️', tag: 'Pilgrimage Tour', badge: 'Top travel pick', desc: 'A sacred Himalayan journey planned with care, comfort, and support.', image: 'https://images.unsplash.com/photo-1626307416562-ee839676f5fc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
   { id: 'kashmir', title: 'Kashmir', icon: '🌸', tag: 'Valley Dream', badge: 'Top travel pick', desc: 'Lakes, gardens, and postcard-perfect valleys for unforgettable escapes.', image: 'https://images.unsplash.com/photo-1595815771614-ade9d652a65d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
-  { id: 'dubai', title: 'Dubai', icon: '🌆', tag: 'City Luxe', badge: 'Top travel pick', desc: 'Luxury city views, desert adventures, and world-class attractions.', image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80' },
 ];
 
 export const internationalPackages = [

@@ -4,6 +4,7 @@ import DestinationsSection from '../components/destinations/DestinationsSection'
 import YatraShowcase from '../components/yatras/YatraShowcase';
 import FleetSlider from '../components/fleet/FleetSlider';
 import WhyChooseUs from '../components/trust/WhyChooseUs';
+import ReviewsSection from '../components/trust/ReviewsSection';
 import ContactSection from '../components/contact/ContactSection';
 
 const Home = () => {
@@ -15,6 +16,7 @@ const Home = () => {
       <YatraShowcase />
       <FleetSlider />
       <WhyChooseUs />
+      <ReviewsSection />
       <ContactSection />
     </div>
   );
