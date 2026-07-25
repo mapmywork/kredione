@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0038A8;
+  --color-primary-dark: #0B43B0;
+  --color-accent: #FF6B00;
+  --color-accent-hover: #F85A00;
+  --color-dark: #0B132B;
+  --color-slate: #0F172A;
+  --color-light: #F8FAFC;
+}
+
+@layer base {
+  body {
+    @apply bg-light text-dark font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+}
