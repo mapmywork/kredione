@@ -9,15 +9,8 @@ const Footer = () => {
           
           {/* Brand & About */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center relative overflow-hidden">
-                <span className="text-primary-dark font-bold text-xl tracking-tighter relative z-10 flex">
-                  K<span className="text-accent">1</span>
-                </span>
-              </div>
-              <span className="text-2xl font-black tracking-tight text-white">
-                Kride<span className="text-accent">One</span>
-              </span>
+            <div className="flex items-center mb-4">
+              <img src="/logo.png" alt="KrideOne Logo" className="h-20 w-20 rounded-full object-cover shadow-xl border-2 border-white/20" />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
               Your trusted all-in-one travel partner based in Ujjain, MP. We offer premium flights, cabs, stays, and sacred yatras with absolute transparency and 24/7 support.
@@ -72,7 +65,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="text-primary shrink-0" size={18} />
-                <a href="tel:+919999999999" className="text-gray-400 hover:text-white transition-colors text-sm">
+                <a href="tel:+917880042400" className="text-gray-400 hover:text-white transition-colors text-sm">
                   {businessInfo.phone}
                 </a>
               </li>

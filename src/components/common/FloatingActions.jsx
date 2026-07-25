@@ -20,7 +20,7 @@ const FloatingActions = () => {
     });
   };
 
-  const whatsappUrl = `https://wa.me/919999999999?text=${encodeURIComponent(businessInfo.whatsappMessage)}`;
+  const whatsappUrl = `https://wa.me/917880042400?text=${encodeURIComponent(businessInfo.whatsappMessage)}`;
 
   return (
     <div className="fixed bottom-6 right-6 flex flex-col gap-4 z-50 items-end">
@@ -40,7 +40,7 @@ const FloatingActions = () => {
 
       {/* Call Button (Mobile Only) */}
       <a 
-        href="tel:+919999999999" 
+        href="tel:+917880042400" 
         className="md:hidden w-14 h-14 bg-accent text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform active:scale-95"
         aria-label="Call Us"
       >

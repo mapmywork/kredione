@@ -47,7 +47,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-white/60 text-sm font-medium mb-1">Call Us 24/7</p>
-                    <a href="tel:+919999999999" className="text-xl font-bold hover:text-accent transition-colors">{businessInfo.phone}</a>
+                    <a href="tel:+917880042400" className="text-xl font-bold hover:text-accent transition-colors">{businessInfo.phone}</a>
                   </div>
                 </div>
                 
@@ -103,7 +103,7 @@ const ContactSection = () => {
                   <input 
                     {...register("phone", { required: true })} 
                     className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-all"
-                    placeholder="+91 XXXXXXXXXX"
+                    placeholder="+91 7880042400"
                   />
                   {errors.phone && <span className="text-red-500 text-xs mt-1">This field is required</span>}
                 </div>

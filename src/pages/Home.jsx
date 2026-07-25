@@ -1,5 +1,6 @@
 import HeroSection from '../components/hero/HeroSection';
 import ServiceGrid from '../components/services/ServiceGrid';
+import DestinationsSection from '../components/destinations/DestinationsSection';
 import YatraShowcase from '../components/yatras/YatraShowcase';
 import FleetSlider from '../components/fleet/FleetSlider';
 import WhyChooseUs from '../components/trust/WhyChooseUs';
@@ -10,6 +11,7 @@ const Home = () => {
     <div className="w-full">
       <HeroSection />
       <ServiceGrid />
+      <DestinationsSection />
       <YatraShowcase />
       <FleetSlider />
       <WhyChooseUs />

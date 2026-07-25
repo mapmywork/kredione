@@ -11,7 +11,7 @@ import {
 
 export const businessInfo = {
   name: "KrideOne",
-  phone: "+91 XXXXXXXXXX",
+  phone: "+91 7880042400",
   email: "info@krideone.in",
   address: "Khachrod, Ujjain, Madhya Pradesh, India",
   whatsappMessage: "Hi KrideOne, I would like to enquire about travel bookings.",
@@ -31,7 +31,7 @@ export const servicesList = [
     title: "Taxi & Outstation",
     description: "Airport drops, local city rides, and long-distance outstation.",
     icon: CarTaxiFront,
-    color: "bg-orange-100 text-accent"
+    color: "bg-blue-100 text-accent"
   },
   {
     id: 3,
@@ -45,7 +45,7 @@ export const servicesList = [
     title: "Bus Booking",
     description: "AC Sleeper & Seater intercity coaches.",
     icon: Bus,
-    color: "bg-orange-100 text-accent"
+    color: "bg-blue-100 text-accent"
   },
   {
     id: 5,
@@ -59,7 +59,7 @@ export const servicesList = [
     title: "Sacred Yatras",
     description: "Mahakal Ujjain, Omkareshwar, and All-India Pilgrimages.",
     icon: Landmark,
-    color: "bg-orange-100 text-accent"
+    color: "bg-blue-100 text-accent"
   },
   {
     id: 7,
@@ -73,7 +73,7 @@ export const servicesList = [
     title: "Travel Insurance",
     description: "Complete coverage for flight drops, health, and luggage safety.",
     icon: ShieldCheck,
-    color: "bg-orange-100 text-accent"
+    color: "bg-blue-100 text-accent"
   }
 ];
 

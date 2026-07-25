@@ -3,7 +3,7 @@ import { fleetOptions, businessInfo } from '../../data/businessData';
 import { Users, Briefcase, Snowflake, Phone, MessageCircle } from 'lucide-react';
 
 const FleetSlider = () => {
-  const whatsappUrl = `https://wa.me/919999999999?text=${encodeURIComponent("Hi KrideOne, I want to book a cab.")}`;
+  const whatsappUrl = `https://wa.me/917880042400?text=${encodeURIComponent("Hi KrideOne, I want to book a cab.")}`;
 
   return (
     <section id="fleet" className="py-24 bg-light">
@@ -64,7 +64,7 @@ const FleetSlider = () => {
 
                 <div className="mt-auto pt-4 border-t border-gray-100 flex flex-col sm:flex-row gap-2">
                   <a 
-                    href="tel:+919999999999"
+                    href="tel:+917880042400"
                     className="flex-1 bg-white border border-gray-200 text-dark hover:bg-gray-50 font-semibold py-2.5 rounded-xl flex items-center justify-center gap-1 text-sm transition-colors"
                   >
                     <Phone size={15} /> Get Quote
