@@ -5,7 +5,7 @@ const reviews = [
   {
     id: 1,
     tag: 'Char Dham Yatra',
-    quote: "Booked our complete Char Dham yatra through Mehar Travels. The entire experience was flawless — hotel, transport, meals, everything was perfectly arranged. Highly recommended!",
+    quote: "Booked our complete Char Dham yatra through KrideOne. The entire experience was flawless — hotel, transport, meals, everything was perfectly arranged. Highly recommended!",
     initials: 'HS',
     avatarColor: 'bg-blue-500',
     name: 'Harpreet Singh',
@@ -15,7 +15,7 @@ const reviews = [
   {
     id: 2,
     tag: 'Dubai Package',
-    quote: "Got the best deal on Dubai flights from Mehar Travels. They also arranged our hotel and visa. The process was so smooth and the price was unbeatable. Will always book from here!",
+    quote: "Got the best deal on Dubai flights from KrideOne. They also arranged our hotel and visa. The process was so smooth and the price was unbeatable. Will always book from here!",
     initials: 'SK',
     avatarColor: 'bg-orange-500',
     name: 'Simranjit Kaur',
@@ -25,7 +25,7 @@ const reviews = [
   {
     id: 3,
     tag: 'Manali Family Package',
-    quote: "Our family trip to Manali was perfect! The group package included everything and the guide was very knowledgeable. Mehar Travels is the best in Jalandhar, no doubt.",
+    quote: "Our family trip to Manali was perfect! The group package included everything and the guide was very knowledgeable. KrideOne is the best in Jalandhar, no doubt.",
     initials: 'RS',
     avatarColor: 'bg-green-500',
     name: 'Rajinder Sharma',
